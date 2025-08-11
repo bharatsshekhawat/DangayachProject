@@ -1,0 +1,90 @@
+.container {
+  text-align: center;
+}
+
+.title h1 {
+  margin: 0;
+  padding: 0;
+  font-size: 3.5em;
+}
+
+.containerTitle {
+  margin: 0 7.5%;
+  background-image: url("../../Images/IMG_9107.JPG");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: 500px;
+  box-sizing: border-box;
+  position: relative;
+}
+
+.titleOfHospitality {
+  background-color: #192047;
+  height: 150px;
+  width: 40%;
+  border: 2px solid white;
+  padding: 20px;
+  margin-left: 350px;
+  position: absolute;
+  top: 8%;
+}
+
+.containerTitle h1 {
+  font-size: 2.5em;
+  color: white;
+}
+
+.containerTitle button {
+  font-size: 1.5em;
+  padding: 5px 70px;
+  background-color: transparent;
+  border: 2px solid black;
+  /* border-radius: 30px; */
+  margin-top: 400px;
+  text-decoration: none;
+  background-color: #192047;
+  color: white;
+  cursor: pointer;
+}
+
+/* .containerTitle button:hover {
+  background-color: #192047;
+  color: white;
+  cursor: pointer;
+} */
+
+.infoContainer {
+  margin: 40px 7.5%;
+  display: grid;
+  grid-template-columns: 50% 50%;
+  height: 600px;
+}
+
+.hospitalityBox1 {
+  text-align: left;
+  padding: 50px 15px;
+  box-sizing: border-box;
+}
+
+.hospitalityBox1 h1 {
+  font-size: 3em;
+  font-weight: 400;
+  margin-bottom: 10px;
+}
+
+.hospitalityBox1 h2 {
+  font-size: 1.7em;
+  margin-bottom: 10px;
+  font-weight: 900;
+}
+
+.hospitalityBox1 p {
+  font-size: 1.4em;
+  font-weight: 300;
+}
+
+.hospitalityBox2 img {
+  width: 100%;
+  height: 600px;
+}
